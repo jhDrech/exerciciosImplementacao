@@ -1,4 +1,4 @@
-package exerciciosimplementacao;
+package biblioteca;
 
 public class Livro {
     private String titulo;
@@ -17,7 +17,9 @@ public class Livro {
         this.qtdAcervo = qtdAcervo;
     }
 
-    public Livro() {}
+    public Livro() {
+
+    }
 
     public String getTitulo() { 
         return titulo; 

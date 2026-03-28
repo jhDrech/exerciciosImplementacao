@@ -1,4 +1,4 @@
-package exerciciosimplementacao;
+package biblioteca;
 public class Professor extends Pessoa {
     private String departamento;
 
@@ -7,7 +7,9 @@ public class Professor extends Pessoa {
         this.departamento = departamento;
     }
 
-    public Professor() {}
+    public Professor() {
+
+    }
 
     public String getDepartamento() { 
         return departamento; 

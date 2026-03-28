@@ -1,3 +1,5 @@
+package biblioteca;
+
 public class Biblioteca {
     private String nomeBiblioteca;
     private String endereco;
@@ -9,24 +11,30 @@ public class Biblioteca {
         this.listaLivros = listaLivros;
     }
 
-    public Biblioteca() {}
+    public Biblioteca() {
+    }
 
     public String getNomeBiblioteca() {
-        return nomeBiblioteca; 
+        return nomeBiblioteca;
     }
-    public void setNomeBiblioteca(String nome) { 
-        this.nomeBiblioteca = nome; 
+
+    public void setNomeBiblioteca(String nome) {
+        this.nomeBiblioteca = nome;
     }
-    public String getEndereco() { 
-        return endereco; 
+
+    public String getEndereco() {
+        return endereco;
     }
+
     public void setEndereco(String endereco) {
-        this.endereco = endereco; 
+        this.endereco = endereco;
     }
-    public Livro[] getListaLivros() { 
-        return listaLivros; 
+
+    public Livro[] getListaLivros() {
+        return listaLivros;
     }
-    public void setListaLivros(Livro[] listaLivros) { 
-        this.listaLivros = listaLivros; 
+
+    public void setListaLivros(Livro[] listaLivros) {
+        this.listaLivros = listaLivros;
     }
 }
